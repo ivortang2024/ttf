@@ -1,0 +1,195 @@
+[
+  {
+    "path": "src/ChillRound/ChillRoundM.ttf",
+    "source": "https://github.com/Warren2060/ChillRound/releases/download/v1.805/ChillRoundM_v1.805.zip",
+    "version": "v1.805",
+    "bytes": 6515060,
+    "sha256": "a7d2fb200b7336cbf7171c2205b7e4d75fdcf11f936da8a8e645cb061e7f0024",
+    "license_files": [
+      "licenses/ChillRound/LICENSE",
+      "licenses/ChillRound/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwWenKai-Screen/LXGWWenKaiScreen.ttf",
+    "source": "https://github.com/lxgw/LxgwWenKai-Screen/releases/download/v1.530/LXGWWenKaiScreen.ttf",
+    "version": "v1.530",
+    "bytes": 26095590,
+    "sha256": "abd13364163e3cd84372b333f2fdcee9efb848634668f1c0ce5788dcd059ee61",
+    "license_files": [
+      "licenses/LxgwWenKai-Screen/OFL.txt",
+      "licenses/LxgwWenKai-Screen/Readme.md"
+    ]
+  },
+  {
+    "path": "src/LxgwWenKai-Screen/LXGWWenKaiGBScreen.ttf",
+    "source": "https://github.com/lxgw/LxgwWenKai-Screen/releases/download/v1.530/LXGWWenKaiGBScreen.ttf",
+    "version": "v1.530",
+    "bytes": 26456786,
+    "sha256": "0df4009ac9dce6eb3b8cb4c4e90de67bb9745e8992a255c03a58dd5fe3f1e503",
+    "license_files": [
+      "licenses/LxgwWenKai-Screen/OFL.txt",
+      "licenses/LxgwWenKai-Screen/Readme.md"
+    ]
+  },
+  {
+    "path": "src/LxgwZhenKai/LXGWZhenKaiSlabGB-Regular.ttf",
+    "source": "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+    "version": "v0.828",
+    "bytes": 17457748,
+    "sha256": "0080f74d986f5f232bad9815c947fa68916edcf17c3ffbaf6a2f72021312034c",
+    "license_files": [
+      "licenses/LxgwZhenKai/OFL.txt",
+      "licenses/LxgwZhenKai/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwWenKai/LXGWWenKai-Regular.ttf",
+    "source": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+    "version": "v1.530",
+    "bytes": 25928940,
+    "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+    "license_files": [
+      "licenses/LxgwWenKai/OFL.txt",
+      "licenses/LxgwWenKai/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwWenKai/LXGWWenKai-Medium.ttf",
+    "source": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+    "version": "v1.530",
+    "bytes": 25800076,
+    "sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+    "license_files": [
+      "licenses/LxgwWenKai/OFL.txt",
+      "licenses/LxgwWenKai/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwWenKai/LXGWWenKai-Light.ttf",
+    "source": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Light.ttf",
+    "version": "v1.530",
+    "bytes": 28625516,
+    "sha256": "9a50e3f0f51fad60d68152d5191bce1a495bfc4b9ceb1cee24833835511d1dca",
+    "license_files": [
+      "licenses/LxgwWenKai/OFL.txt",
+      "licenses/LxgwWenKai/README.md"
+    ]
+  },
+  {
+    "path": "src/source-han-sans/SourceHanSansSC-Regular.otf",
+    "source": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/09_SourceHanSansSC.zip",
+    "version": "2.005R",
+    "bytes": 16529832,
+    "sha256": "f1d8611151880c6c336aabeac4640ef434fa13cbfbf1ffe82d0a71b2a5637256",
+    "license_files": [
+      "licenses/source-han-sans/LICENSE.txt",
+      "licenses/source-han-sans/README-CN.md",
+      "licenses/source-han-sans/README-JP.md",
+      "licenses/source-han-sans/README-KR.md",
+      "licenses/source-han-sans/README-TW.md",
+      "licenses/source-han-sans/README.md"
+    ]
+  },
+  {
+    "path": "src/source-han-sans/SourceHanSansTC-Regular.otf",
+    "source": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/10_SourceHanSansTC.zip",
+    "version": "2.005R",
+    "bytes": 16528276,
+    "sha256": "10e6d832bc73650840aa7fbfec4e10c527f8136ae2aec71c3e1c13a67475c24a",
+    "license_files": [
+      "licenses/source-han-sans/LICENSE.txt",
+      "licenses/source-han-sans/README-CN.md",
+      "licenses/source-han-sans/README-JP.md",
+      "licenses/source-han-sans/README-KR.md",
+      "licenses/source-han-sans/README-TW.md",
+      "licenses/source-han-sans/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwNeoXiHei/LXGWNeoXiHei.ttf",
+    "source": "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+    "version": "v1.309",
+    "bytes": 7475784,
+    "sha256": "2e938517d1bb2d23c452829bac6c2830a4577d9eebbad22445c5c4191eb4308f",
+    "license_files": [
+      "licenses/LxgwNeoXiHei/LICENSE.md",
+      "licenses/LxgwNeoXiHei/LICENSE_CHS.md",
+      "licenses/LxgwNeoXiHei/README.md"
+    ]
+  },
+  {
+    "path": "src/LxgwNeoZhiSong/LXGWNeoZhiSong.ttf",
+    "source": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+    "version": "v1.071",
+    "bytes": 10483620,
+    "sha256": "fd5856f9e43513ab1ed6e50abd057b37b50f15faae1ff292c028049f168cb44f",
+    "license_files": [
+      "licenses/LxgwNeoZhiSong/LICENSE.md",
+      "licenses/LxgwNeoZhiSong/LICENSE_CHS.md",
+      "licenses/LxgwNeoZhiSong/README.md"
+    ]
+  },
+  {
+    "path": "src/source-han-serif/SourceHanSerifSC-Regular.otf",
+    "source": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/09_SourceHanSerifSC.zip",
+    "version": "2.003R",
+    "bytes": 24543332,
+    "sha256": "78aa7a328fd974df2d688c8a9fd74a33d8334dfa84ab24d9d11efb2ffc464117",
+    "license_files": [
+      "licenses/source-han-serif/LICENSE.txt",
+      "licenses/source-han-serif/README-CN.md",
+      "licenses/source-han-serif/README-JP.md",
+      "licenses/source-han-serif/README-KR.md",
+      "licenses/source-han-serif/README-TW.md",
+      "licenses/source-han-serif/README.md"
+    ]
+  },
+  {
+    "path": "src/source-han-serif/SourceHanSerifTC-Regular.otf",
+    "source": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/10_SourceHanSerifTC.zip",
+    "version": "2.003R",
+    "bytes": 24542148,
+    "sha256": "659c9606d8fda03372247b99ec5e5bbc5a034e06a70d80fb00546772c582d3e5",
+    "license_files": [
+      "licenses/source-han-serif/LICENSE.txt",
+      "licenses/source-han-serif/README-CN.md",
+      "licenses/source-han-serif/README-JP.md",
+      "licenses/source-han-serif/README-KR.md",
+      "licenses/source-han-serif/README-TW.md",
+      "licenses/source-han-serif/README.md"
+    ]
+  },
+  {
+    "path": "src/zhuque/ZhuqueFangsong-Regular.ttf",
+    "source": "https://github.com/TrionesType/zhuque/releases/download/v0.212/ZhuqueFangsong-v0.212.zip",
+    "version": "v0.212",
+    "bytes": 8824084,
+    "sha256": "558c62730844fe54ba220146ed62f859d4e2880188d92d985f8921c6e3743bc4",
+    "license_files": [
+      "licenses/zhuque/LICENSE.txt",
+      "licenses/zhuque/README.md"
+    ]
+  },
+  {
+    "path": "src/KirakaraMaru/KirakaraMaru_1.2-Regular.ttf",
+    "source": "https://github.com/feiyangjun-1/KirakaraMaru/releases/download/1.2/KirakaraMaru_1.2-Regular.ttf",
+    "version": "1.2",
+    "bytes": 9435592,
+    "sha256": "5b299d744ba454b71846d2ecffc612250706c2bcc06fec508828d7735afea4ca",
+    "license_files": [
+      "licenses/KirakaraMaru/LICENSE",
+      "licenses/KirakaraMaru/README.md"
+    ]
+  },
+  {
+    "path": "src/KingHwa-OldSong/KingHwa-OldSong-v2.002.ttf",
+    "source": "https://raw.githubusercontent.com/cntrump/imitation_typeface_fonts/main/京華老宋体v2.002.ttf",
+    "version": "2.002",
+    "bytes": 36587506,
+    "sha256": "35d92af5ac4e9485e8e7749098e67211da5885d2697d95aea979fe4acd19ee2a",
+    "license_files": [
+      "licenses/KingHwa-OldSong/ReadMe.md"
+    ]
+  }
+]
